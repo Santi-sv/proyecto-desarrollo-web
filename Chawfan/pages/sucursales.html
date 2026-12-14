@@ -5,71 +5,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chaw Fan | Nuestras Sucursales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
 </head>
 
-<body>
+<body class="sitio">
 
-  <header>
-    <p><a href="../index.html"><img src="../img/logo.svg" alt="Chaw Fan – Inicio"></a></p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="../index.html">Inicio</a></li>
-        <li><a href="menu.html">Menú</a></li>
-        <li><a href="sucursales.html" aria-current="page">Sucursales</a></li>
-        <li><a href="promociones.html">Promociones</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+  <header class="cabecera">
+    <p class="marca"><a class="marca-enlace" href="../index.html"><img class="logo" src="../img/logo.svg" alt="Chaw Fan – Inicio"></a></p>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <ul class="enlaces">
+        <li><a class="enlace" href="../index.html">Inicio</a></li>
+        <li><a class="enlace" href="menu.html">Menú</a></li>
+        <li><a class="enlace enlace-activo" href="sucursales.html" aria-current="page">Sucursales</a></li>
+        <li><a class="enlace" href="promociones.html">Promociones</a></li>
+        <li><a class="enlace" href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
-    <section>
-      <h1>Nuestras Sucursales</h1>
-      <p>Vení a disfrutar de la auténtica experiencia de la cocina china tradicional en cualquiera de nuestros salones.</p>
+  <main class="contenido">
+    <section class="hero">
+      <h1 class="titulo-principal">Nuestras Sucursales</h1>
+      <p class="texto">Vení a disfrutar de la auténtica experiencia de la cocina china tradicional en cualquiera de nuestros salones.</p>
     </section>
 
-    <section>
-      <h2>Puntos de encuentro</h2>
-      <p>Consultá las direcciones y los horarios de nuestras sucursales en Barrio Chino y Centro.</p>
-      <article>
-        <h3>Sucursal Barrio Chino</h3>
-        <p><strong>Dirección:</strong> Mendoza 1650, Belgrano</p>
-        <p><strong>Horarios:</strong> Martes a Domingos de 12:00 a 23:30 hs.</p>
-        <p><strong>Teléfono:</strong> (011) 4788-9900</p>
-        <p>Salón ambientado, mesas redondas tradicionales con plato giratorio y opción para llevar.</p>
+    <section class="seccion">
+      <h2 class="titulo-seccion">Puntos de encuentro</h2>
+      <p class="texto">Consultá las direcciones y los horarios de nuestras sucursales en Barrio Chino y Centro.</p>
+      <article class="tarjeta">
+        <h3 class="titulo-tarjeta">Sucursal Barrio Chino</h3>
+        <p class="texto"><strong>Dirección:</strong> Mendoza 1650, Belgrano</p>
+        <p class="texto"><strong>Horarios:</strong> Martes a Domingos de 12:00 a 23:30 hs.</p>
+        <p class="texto"><strong>Teléfono:</strong> (011) 4788-9900</p>
+        <p class="texto">Salón ambientado, mesas redondas tradicionales con plato giratorio y opción para llevar.</p>
       </article>
 
-      <article>
-        <h3>Sucursal Centro</h3>
-        <p><strong>Dirección:</strong> Av. Corrientes 1240, San Nicolás</p>
-        <p><strong>Horarios:</strong> Todos los días de 11:30 a 00:00 hs.</p>
-        <p><strong>Teléfono:</strong> (011) 4372-5544</p>
-        <p>Ideal para almuerzos ejecutivos al wok y cenas después del teatro.</p>
+      <article class="tarjeta">
+        <h3 class="titulo-tarjeta">Sucursal Centro</h3>
+        <p class="texto"><strong>Dirección:</strong> Av. Corrientes 1240, San Nicolás</p>
+        <p class="texto"><strong>Horarios:</strong> Todos los días de 11:30 a 00:00 hs.</p>
+        <p class="texto"><strong>Teléfono:</strong> (011) 4372-5544</p>
+        <p class="texto">Ideal para almuerzos ejecutivos al wok y cenas después del teatro.</p>
       </article>
 
-      <figure>
-        <img src="../img/fachada-ilustrativa.svg" alt="Fachada ilustrada con un cartel de Chaw Fan">
-        <figcaption>Ilustración de la entrada de un restaurante.</figcaption>
+      <figure class="figura">
+        <img class="imagen" src="../img/fachada-ilustrativa.svg" alt="Fachada ilustrada con un cartel de Chaw Fan">
+        <figcaption class="leyenda">Ilustración de la entrada de un restaurante.</figcaption>
       </figure>
     </section>
 
-    <section>
-      <h2>Servicios en Todas las Sedes</h2>
-      <ul>
+    <section class="seccion">
+      <h2 class="titulo-seccion">Servicios en Todas las Sedes</h2>
+      <ul class="lista">
         <li>Opciones vegetarianas y celíacas al wok</li>
         <li>Conexión Wi-Fi libre para clientes</li>
         <li>Retiro por mostrador (Take Away)</li>
-        <li>Información sobre reservas en la <a href="contacto.html">sección de contacto</a></li>
+        <li>Información sobre reservas en la <a class="enlace" href="contacto.html">sección de contacto</a></li>
       </ul>
     </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Chaw Fan. Todos los derechos reservados.</p>
-    <nav aria-label="Compartir el proyecto en redes sociales">
-      <ul>
-        <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en Facebook</a></li>
-        <li><a href="https://x.com/intent/post?url=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en X</a></li>
+  <footer class="pie">
+    <p class="texto">&copy; 2026 Chaw Fan. Todos los derechos reservados.</p>
+    <nav class="redes" aria-label="Compartir el proyecto en redes sociales">
+      <ul class="enlaces">
+        <li><a class="enlace" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en Facebook</a></li>
+        <li><a class="enlace" href="https://x.com/intent/post?url=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en X</a></li>
       </ul>
     </nav>
   </footer>

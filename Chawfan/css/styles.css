@@ -1,0 +1,144 @@
+/* 01. Identidad visual y tipografía */
+.sitio {
+  --primario: #811f28;
+  --secundario: #fbf3e5;
+  --acento: #e9bd6a;
+  --texto: #302520;
+  --suave: #65554c;
+  --superficie: #fffaf2;
+  --borde: #e8d7bf;
+  margin: 0;
+  background-color: var(--secundario);
+  color: var(--texto);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.titulo-principal, .titulo-seccion, .titulo-tarjeta {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.2;
+  margin: 0 0 0.8rem;
+}
+.titulo-principal { font-size: clamp(2rem, 5vw, 4rem); font-weight: 800; }
+.titulo-seccion { font-size: clamp(1.4rem, 3vw, 2rem); font-weight: 700; color: var(--primario); }
+.titulo-tarjeta { font-size: 1.12rem; font-weight: 700; }
+.texto { margin: 0 0 1rem; }
+.precio { font-size: 1.2rem; font-weight: 700; color: var(--primario); margin: 0.5rem 0 0; }
+.enlace { color: var(--primario); text-underline-offset: 0.2em; }
+.enlace:focus-visible, .boton:focus-visible, .marca-enlace:focus-visible {
+  outline: 3px solid #ad650c;
+  outline-offset: 4px;
+}
+
+/* 02. Cabecera y navegación */
+.cabecera {
+  background-color: var(--superficie);
+  border-bottom: 1px solid var(--borde);
+  padding: 1rem clamp(1rem, 5vw, 4rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.marca { margin: 0; }
+.marca-enlace { display: block; }
+.logo { display: block; width: 150px; max-width: 100%; height: auto; }
+.enlaces { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; margin: 0; padding: 0; }
+.navegacion .enlace {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.4rem;
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--texto);
+}
+.navegacion .enlace:hover, .navegacion .enlace-activo { background-color: var(--primario); color: var(--superficie); }
+
+/* 03. Portadas y estructura */
+.contenido { width: min(100% - 2rem, 1120px); margin: 1.5rem auto 3rem; flex: 1; }
+.hero {
+  box-sizing: border-box;
+  border-radius: 1.25rem;
+  padding: clamp(2rem, 6vw, 4.5rem);
+  background-color: var(--primario);
+  background-image: linear-gradient(120deg, #54141c, #922b33);
+  color: var(--superficie);
+  border-bottom: 5px solid var(--acento);
+  margin-bottom: 2rem;
+}
+.hero .texto { max-width: 42rem; font-size: 1.1rem; }
+.hero .enlace { color: var(--acento); }
+.hero-inicio { min-height: 280px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.boton {
+  display: inline-block;
+  background-color: var(--acento);
+  color: #302520;
+  border-radius: 0.5rem;
+  padding: 0.8rem 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.boton:hover { background-color: #f5d89d; }
+.seccion {
+  box-sizing: border-box;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  padding: clamp(1.1rem, 4vw, 2.5rem);
+  border-radius: 1rem;
+  margin: 0 0 1.5rem;
+}
+.seccion .texto { max-width: 72ch; }
+
+/* 04. Tarjetas, listas e imágenes */
+.tarjeta {
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--acento);
+  border-radius: 0.65rem;
+  padding: 1.2rem;
+  margin: 0.8rem 0;
+}
+.grilla {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0;
+}
+.grilla .tarjeta { height: 100%; margin: 0; }
+.lista { padding-left: 1.4rem; margin: 0.5rem 0 1rem; }
+.figura { margin: 1.5rem 0 0; }
+.imagen {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 0.7rem;
+  background-color: var(--secundario);
+}
+.leyenda { font-size: 0.88rem; color: var(--suave); margin-top: 0.5rem; }
+
+/* 05. Pie de página */
+.pie {
+  padding: 1.75rem 1rem;
+  background-color: #302520;
+  color: var(--superficie);
+  text-align: center;
+  border-top: 4px solid var(--acento);
+}
+.redes .enlace { color: var(--acento); font-size: 0.9rem; padding: 0.25rem; }
+
+/* 06. Diseño responsive (Mobile First) */
+@media (min-width: 640px) {
+  .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .cabecera { flex-direction: row; justify-content: space-between; }
+  .grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
