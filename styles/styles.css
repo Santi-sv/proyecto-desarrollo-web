@@ -98,7 +98,7 @@
   border-radius: 1rem;
   margin-bottom: 1.55rem;
   background-color: #281517;
-  background-image: linear-gradient(90deg, #110809f5 0%, #140b0deb 47%, #140b0d8f 100%), url('../img/arroz-wok.webp');
+  background-image: linear-gradient(90deg, #110809f5 0%, #140b0deb 47%, #140b0db3 100%), url('../img/arroz-wok.webp');
   background-size: cover;
   background-position: center;
   box-shadow: 0 14px 35px #00000055;
@@ -166,10 +166,10 @@
   color: var(--texto);
 }
 .imagen-sucursal { aspect-ratio: 16 / 9; }
-.imagen-combo { aspect-ratio: 4 / 3; }
 .figura { margin: 0; min-width: 0; }
 .imagen { display: block; width: 100%; height: auto; border-radius: 0.65rem; background-color: #332520; }
-.foto-natural { filter: saturate(0.83) contrast(0.97) brightness(1.04); }
+/* Ajuste suave de color en las escenas del restaurante. */
+.foto-natural { filter: saturate(0.78) contrast(0.96); }
 .lista { padding-left: 1.25rem; margin: 0.35rem 0 1rem; }
 .item-lista { margin-bottom: 0.35rem; }
 .descuento { display: block; font-size: 2rem; font-weight: 800; color: var(--acento); line-height: 1.3; margin-bottom: 0.4rem; }
@@ -244,10 +244,8 @@
 /* 07. Diseño adaptable: Mobile First */
 @media (min-width: 640px) {
   .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .grilla-dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bloque-visual { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .tarjeta-combo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; }
-  .imagen-combo { aspect-ratio: 4 / 3; }
 }
 @media (min-width: 900px) {
   .cabecera { flex-direction: row; justify-content: space-between; }
