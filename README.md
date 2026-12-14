@@ -1,20 +1,25 @@
 # Chaw Fan — Pre-entrega 3
 
-Proyecto académico de desarrollo web: sitio de gastronomía china realizado con HTML5 y CSS3, sin frameworks ni JavaScript.
+Proyecto académico de desarrollo web: sitio de gastronomía china realizado con HTML5 semántico y CSS3. Se conserva el contenido, los precios y los datos de las entregas anteriores. No utiliza JavaScript, frameworks ni librerías de componentes.
 
-## Cómo visualizar
+## Visualización
 
-Clonar o descargar el repositorio y abrir `index.html` en un navegador. Las cinco páginas comparten `styles/styles.css`. Las imágenes generadas se guardan localmente en `img/`, optimizadas en WebP. Google Fonts y la fotografía externa de Chaw Mien requieren conexión; las fuentes cuentan con alternativas genéricas.
+Descargar o clonar el repositorio y abrir `index.html` en un navegador. La navegación funciona mediante rutas relativas. Todas las imágenes se guardan en `img/` en formato WebP; únicamente las fuentes de Google Fonts y los enlaces para compartir requieren conexión a internet. Las fuentes tienen alternativas genéricas.
 
 ## Estructura
 
-- `index.html`: inicio.
-- `pages/`: menú, sucursales, promociones y contacto.
-- `styles/styles.css`: hoja de estilos externa, organizada mediante comentarios.
-- `img/`: recursos visuales.
+- `index.html`: Inicio.
+- `pages/menu.html`: Menú.
+- `pages/sucursales.html`: Sucursales.
+- `pages/promociones.html`: Promociones.
+- `pages/contacto.html`: Contacto.
+- `styles/styles.css`: hoja de estilos externa compartida y organizada mediante comentarios.
+- `img/`: imágenes optimizadas.
 
-## Créditos y carácter académico
+## Identidad visual
 
-El logo y las representaciones de platos, inauguración, interior y oficina fueron generados con IA para este ejercicio. Son imágenes conceptuales, no registros de personas o acontecimientos reales. Los datos comerciales corresponden al contenido académico original.
+Rojo #A51018, negro #101010, dorado #F4C34F y crema #FFF3DF. Tipografías Montserrat y Nunito Sans, con fallback `sans-serif`. Se aplica Flexbox, CSS Grid, Media Queries, jerarquía tipográfica y selectores de clases, sin estilos en línea ni `!important`.
 
-Fotografía externa de Chaw Mien: [Chow Mein with pork - Unithai 2025-07-30.jpg](https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg), Andy Li, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Se utiliza como referencia gastronómica. Se conservan las ilustraciones SVG originales en el historial de Git.
+## Imágenes y alcance académico
+
+El logo y las imágenes de platos, inauguración, salón, oficina y envases son representaciones conceptuales generadas con IA para este ejercicio. No son registros de personas, locales ni acontecimientos reales. Las gráficas de beneficios bancarios están realizadas con CSS y no representan tarjetas oficiales. Los datos comerciales se conservan como contenido académico y deben verificarse antes de cualquier uso comercial.

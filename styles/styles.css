@@ -4,160 +4,218 @@
   --secundario: #101010;
   --acento: #f4c34f;
   --texto: #fff3df;
-  --suave: #dfcbb4;
-  --superficie: #201a18;
-  --borde: #604026;
+  --texto-secundario: #dfcbb4;
+  --superficie: #211a18;
+  --borde: #62432b;
   margin: 0;
   min-height: 100vh;
-  background-color: var(--secundario);
-  background-image: radial-gradient(ellipse at top, #381416 0%, #101010 55%);
-  color: var(--texto);
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 400;
-  font-size: 1rem;
-  line-height: 1.65;
   display: flex;
   flex-direction: column;
+  background-color: var(--secundario);
+  background-image: radial-gradient(ellipse at top, #321317 0%, #101010 55%);
+  color: var(--texto);
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
 }
 .titulo-principal, .titulo-seccion, .titulo-tarjeta {
   font-family: 'Montserrat', sans-serif;
-  line-height: 1.18;
+  line-height: 1.2;
+  margin: 0 0 0.85rem;
+}
+.titulo-principal {
+  font-size: clamp(2.1rem, 5.8vw, 4.25rem);
+  font-weight: 800;
+  color: var(--texto);
+  text-shadow: -1px -1px 0 #000000, 1px -1px 0 #000000,
+    -1px 1px 0 #000000, 1px 1px 0 #000000, 0 3px 8px #000000a6;
+  overflow-wrap: anywhere;
+}
+.titulo-seccion { font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 800; }
+.titulo-tarjeta { font-size: 1.12rem; font-weight: 700; }
+.texto { margin: 0 0 1rem; }
+.etiqueta {
+  color: var(--acento);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
   margin: 0 0 0.8rem;
 }
-.titulo-principal { font-size: clamp(2.2rem, 6vw, 4.5rem); font-weight: 800; color: var(--texto); text-shadow: 2px 3px 0 #000000; }
-.titulo-seccion { font-size: clamp(1.55rem, 3vw, 2.4rem); font-weight: 800; }
-.titulo-tarjeta { font-size: 1.15rem; font-weight: 700; }
-.texto { margin: 0 0 1rem; }
-.etiqueta { color: var(--acento); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; margin: 0 0 0.8rem; }
-.precio { font-size: 1.25rem; font-weight: 700; color: var(--acento); margin: 0.5rem 0 0; }
+.precio { font-size: 1.25rem; font-weight: 800; color: var(--acento); margin: 0; }
 .enlace { color: var(--acento); text-underline-offset: 0.2em; }
-.enlace:focus-visible, .boton:focus-visible, .marca-enlace:focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
-
+.enlace:hover { color: #ffe2a0; }
+.enlace:focus-visible, .boton:focus-visible, .marca-enlace:focus-visible, .enlace-nav:focus-visible {
+  outline: 3px solid var(--acento);
+  outline-offset: 4px;
+}
 /* 02. Cabecera y navegación */
 .cabecera {
-  background-color: #101010;
+  box-sizing: border-box;
+  background-color: #100d0c;
   border-bottom: 1px solid var(--borde);
-  padding: 0.75rem clamp(1rem, 5vw, 4rem);
+  padding: 0.7rem clamp(0.8rem, 4vw, 3rem);
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.55rem;
 }
-.marca { margin: 0; }
-.marca-enlace { display: block; }
-.logo { display: block; width: 112px; height: auto; max-width: 100%; border-radius: 12px; }
-.enlaces { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; margin: 0; padding: 0; }
-.navegacion .enlace { display: block; padding: 0.55rem 0.85rem; border-radius: 0.4rem; text-decoration: none; font-weight: 700; color: var(--texto); transition: background-color 0.2s; }
-.navegacion .enlace:hover, .navegacion .enlace-activo { background-color: var(--primario); color: #ffffff; }
-
+.marca-enlace { display: block; flex: 0 0 auto; }
+.logo { display: block; width: 100px; height: auto; max-width: 100%; border-radius: 0.45rem; }
+.navegacion { max-width: 100%; }
+.enlaces-nav, .enlaces-redes {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0;
+  margin: 0;
+}
+.enlace-nav {
+  display: block;
+  padding: 0.48rem 0.75rem;
+  border: 1px solid #100d0c;
+  border-radius: 0.45rem;
+  color: var(--texto);
+  font-weight: 700;
+  font-size: 0.94rem;
+  text-decoration: none;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+.enlace-nav:hover, .enlace-activo { background-color: var(--primario); border-color: #d24945; color: #ffffff; }
 /* 03. Portadas y secciones */
-.contenido { width: min(100% - 2rem, 1180px); margin: 1.5rem auto 3rem; flex: 1; }
+.contenido { width: min(calc(100% - 2rem), 1180px); margin: 1.35rem auto 3rem; flex: 1; min-width: 0; }
 .hero {
   box-sizing: border-box;
-  border-radius: 1.2rem;
-  padding: clamp(2rem, 7vw, 5rem);
-  background-color: #481419;
-  background-image: linear-gradient(110deg, #210e10, #711b24);
-  border: 1px solid #7e452b;
+  display: flex;
+  align-items: center;
+  min-height: 260px;
+  padding: clamp(1.45rem, 5vw, 4.3rem);
+  border: 1px solid #825332;
   border-bottom: 4px solid var(--acento);
-  margin-bottom: 2rem;
-  box-shadow: 0 16px 40px #00000066;
+  border-radius: 1rem;
+  margin-bottom: 1.55rem;
+  background-color: #281517;
+  background-image: linear-gradient(90deg, #110809f5 0%, #140b0deb 47%, #140b0d8f 100%), url('../img/arroz-wok.webp');
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 14px 35px #00000055;
 }
-.hero-inicio {
-  min-height: 420px;
+.hero-inicio { min-height: clamp(340px, 38vw, 470px); }
+.pagina-menu .hero { background-image: linear-gradient(90deg, #110809f5, #110809c9), url('../img/chaw-mien.webp'); }
+.pagina-sucursales .hero { background-image: linear-gradient(90deg, #110809f5, #110809c9), url('../img/interior.webp'); }
+.pagina-promociones .hero { background-image: linear-gradient(90deg, #110809f5, #110809c9), url('../img/combo-parejas.webp'); }
+.pagina-contacto .hero { background-image: linear-gradient(90deg, #110809f5, #110809d1), url('../img/contacto.webp'); }
+.hero-cuerpo { max-width: 43rem; min-width: 0; }
+.hero-texto { max-width: 37rem; font-size: 1.12rem; font-weight: 600; }
+.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin-top: 1.4rem; }
+.boton {
+  box-sizing: border-box;
+  display: inline-block;
+  background-color: var(--acento);
+  color: #17110b;
+  border: 1px solid var(--acento);
+  border-radius: 0.4rem;
+  padding: 0.7rem 1.1rem;
+  font-weight: 800;
+  text-decoration: none;
+  line-height: 1.4;
+  transition: background-color 0.2s, transform 0.2s;
+}
+.boton:hover { background-color: #ffe0a0; transform: translateY(-2px); }
+.boton-secundario { background-color: #181110; color: var(--acento); }
+.boton-secundario:hover { background-color: #36291c; }
+.seccion {
+  box-sizing: border-box;
+  padding: clamp(1.1rem, 3.5vw, 2.3rem);
+  margin: 0 0 1.4rem;
+  background-color: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: 0.9rem;
+}
+.seccion-historia { background-image: linear-gradient(115deg, #32201a, #1a1716); border-left: 4px solid var(--acento); }
+.seccion-ofertas { background-image: linear-gradient(135deg, #3b1015, #201416); }
+.bloque-visual { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; align-items: center; }
+.bloque-texto { min-width: 0; }
+/* 04. Tarjetas, fotografías y listas */
+.grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1rem 0; }
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  min-width: 0;
+  overflow: hidden;
+  background-color: #2a211e;
+  border: 1px solid var(--borde);
+  border-radius: 0.7rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.tarjeta:hover { border-color: #b78542; box-shadow: 0 8px 18px #00000033; }
+.tarjeta-cuerpo { display: flex; flex-direction: column; flex: 1; min-width: 0; padding: 1.15rem; }
+.tarjeta-cuerpo .precio { margin-top: auto; }
+.tarjeta-cuerpo .boton { align-self: flex-start; margin-top: 0.5rem; }
+.foto-plato, .imagen-sucursal, .imagen-combo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background-color: #332520;
+  color: var(--texto);
+}
+.imagen-sucursal { aspect-ratio: 16 / 9; }
+.imagen-combo { aspect-ratio: 4 / 3; }
+.figura { margin: 0; min-width: 0; }
+.imagen { display: block; width: 100%; height: auto; border-radius: 0.65rem; background-color: #332520; }
+.foto-natural { filter: saturate(0.83) contrast(0.97) brightness(1.04); }
+.lista { padding-left: 1.25rem; margin: 0.35rem 0 1rem; }
+.item-lista { margin-bottom: 0.35rem; }
+.descuento { display: block; font-size: 2rem; font-weight: 800; color: var(--acento); line-height: 1.3; margin-bottom: 0.4rem; }
+/* 05. Recursos gráficos de promociones construidos con CSS */
+.beneficio-visual {
+  box-sizing: border-box;
+  aspect-ratio: 4 / 3;
+  width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  background-image: linear-gradient(90deg, #110809f5 0%, #160a0be8 38%, #160a0b66 100%), url('../img/arroz-wok.webp');
-  background-position: center;
-  background-size: cover;
+  gap: 0.7rem;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  background-color: #302315;
+  background-image: linear-gradient(135deg, #1d140c, #493218 70%, #806038);
+  color: #fff3df;
 }
-.hero .texto { max-width: 42rem; font-size: 1.15rem; color: var(--texto); }
-.boton { display: inline-block; background-color: var(--acento); color: #17110b; border-radius: 0.45rem; padding: 0.85rem 1.3rem; font-weight: 800; text-decoration: none; transition: background-color 0.2s, transform 0.2s; }
-.boton:hover { background-color: #ffe0a0; transform: translateY(-2px); }
-.boton-secundario { margin-top: 1rem; }
-.seccion { box-sizing: border-box; background-color: var(--superficie); border: 1px solid var(--borde); padding: clamp(1.25rem, 4vw, 2.8rem); border-radius: 1rem; margin: 0 0 1.5rem; }
-.seccion .texto { max-width: 72ch; }
-.seccion-historia { background-image: linear-gradient(115deg, #32201a, #1a1716); border-left: 4px solid var(--acento); }
-.seccion-destacados { background-color: #171414; }
-.seccion-ofertas { background-image: linear-gradient(135deg, #3b1015, #201416); }
-.seccion .titulo-seccion { color: var(--texto); }
-
-/* 04. Tarjetas, fotografías y listas */
-.tarjeta { box-sizing: border-box; background-color: #29201e; border: 1px solid #604026; border-radius: 0.85rem; padding: 1.2rem; margin: 0.8rem 0; overflow: hidden; transition: border-color 0.2s; }
-.tarjeta:hover { border-color: var(--acento); }
-.grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; list-style: none; padding: 0; margin: 1.2rem 0; }
-.grilla .tarjeta { height: 100%; margin: 0; }
-.foto-plato {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  border-radius: 0.5rem;
-  margin-bottom: 1rem;
-  background-color: #332520;
-  color: var(--texto);
-}
-.lista { padding-left: 1.4rem; margin: 0.5rem 0 1rem; }
-.figura { margin: 1.5rem 0 0; }
-.imagen {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 0.7rem;
-  background-color: #332520;
-  color: var(--texto);
-}
-.leyenda { font-size: 0.85rem; color: var(--suave); margin-top: 0.5rem; }
-.descuento { font-size: 2rem; font-weight: 800; color: var(--acento); }
-
-.galeria .figura { margin: 0; }
-.galeria .imagen { aspect-ratio: 16 / 9; object-fit: cover; }
-.figura-ancha .imagen { max-width: 100%; }
-.grilla .tarjeta { display: flex; flex-direction: column; }
-.grilla .precio { margin-top: auto; }
-.grilla-dos { grid-template-columns: minmax(0, 1fr); }
-
-/* Portadas interiores: imágenes y capa de contraste */
-.pagina-menu .hero {
-  background-image: linear-gradient(90deg, #110809f5, #110809b8), url('../img/arroz-wok.webp');
-  background-size: cover;
-  background-position: center;
-}
-.pagina-sucursales .hero {
-  background-image: linear-gradient(90deg, #110809f5, #110809b8), url('../img/interior.webp');
-  background-size: cover;
-  background-position: center;
-}
-.pagina-promociones .hero {
-  background-image: linear-gradient(90deg, #110809f5, #110809b8), url('../img/empanadas.webp');
-  background-size: cover;
-  background-position: center;
-}
-.pagina-contacto .hero {
-  background-image: linear-gradient(90deg, #110809f5, #110809b8), url('../img/contacto.webp');
-  background-size: cover;
-  background-position: center;
-}
-
-/* 05. Pie de página */
-.pie { padding: 1.75rem 1rem; background-color: #100d0c; color: var(--texto); text-align: center; border-top: 2px solid var(--acento); }
-.redes .enlace { color: var(--acento); font-size: 0.9rem; padding: 0.25rem; }
-
-/* 06. Diseño responsive (Mobile First) */
+.beneficio-azul { background-color: #193752; background-image: linear-gradient(135deg, #101c2e, #1f4163, #315877); }
+.beneficio-rojo { background-color: #7a1c25; background-image: linear-gradient(135deg, #391217, #8b2129, #af4545); }
+.tarjeta-banco-chip { width: 42px; height: 31px; border: 1px solid #f7e5b5; border-radius: 0.4rem; background-image: linear-gradient(135deg, #d4a953, #f2deb0, #b68940); }
+.tarjeta-banco-marca { font-family: 'Montserrat', sans-serif; font-size: clamp(1.3rem, 3vw, 2rem); font-weight: 800; line-height: 1.15; }
+.tarjeta-banco-tipo { font-size: 0.72rem; letter-spacing: 0.16em; font-weight: 700; }
+/* 06. Pie de página */
+.pie { background-color: #100d0c; color: var(--texto); text-align: center; padding: 1.6rem 1rem; border-top: 2px solid var(--acento); }
+.pie-texto { margin-bottom: 0.35rem; }
+.nota-academica { color: var(--texto-secundario); font-size: 0.83rem; }
+.enlaces-redes .enlace { display: block; padding: 0.3rem; font-size: 0.9rem; }
+/* 07. Diseño adaptable: Mobile First */
 @media (min-width: 640px) {
   .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grilla-dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bloque-visual { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .tarjeta-combo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; }
+  .imagen-combo { aspect-ratio: 4 / 3; }
+  .beneficio-visual { aspect-ratio: 16 / 9; }
 }
 @media (min-width: 900px) {
   .cabecera { flex-direction: row; justify-content: space-between; }
+  .logo { width: 118px; }
+  .enlaces-nav { gap: 0.75rem; }
   .grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .grilla-dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logo { width: 132px; }
+  .bloque-contacto { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .boton, .tarjeta, .navegacion .enlace { transition: none; }
+  .boton, .tarjeta, .enlace-nav { transition: none; }
   .boton:hover { transform: none; }
 }
