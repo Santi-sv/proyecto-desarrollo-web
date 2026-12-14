@@ -8,13 +8,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Nunito+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="icon" type="image/webp" href="img/logo.webp">
 </head>
 
-<body class="sitio">
+<body class="sitio pagina-index">
 
   <header class="cabecera">
-    <p class="marca"><a class="marca-enlace" href="index.html"><img class="logo" src="img/logo.svg" alt="Chaw Fan – Inicio"></a></p>
+    <p class="marca"><a class="marca-enlace" href="index.html"><img class="logo" src="img/logo.webp" alt="Chaw Fan – dragón chino con un plato de fideos" width="176" height="176"></a></p>
     <nav class="navegacion" aria-label="Navegación principal">
       <ul class="enlaces">
         <li><a class="enlace enlace-activo" href="index.html" aria-current="page">Inicio</a></li>
@@ -28,48 +29,52 @@
 
   <main class="contenido">
     <section class="hero hero-inicio">
+      <p class="etiqueta">COCINA CHINA · TRADICIÓN AL WOK</p>
       <h1 class="titulo-principal">Chaw Fan</h1>
       <p class="texto">Explorá nuestros platos tradicionales de comida china.</p>
       <a class="boton" href="pages/menu.html">Ver nuestra carta</a>
     </section>
 
-    <section class="seccion">
+    <section class="seccion seccion-historia">
+      <p class="etiqueta">NUESTRA HISTORIA</p>
       <h2 class="titulo-seccion">Quiénes somos</h2>
       <p class="texto">Hay sabores que te hacen cerrar los ojos y volver a un lugar donde fuiste feliz. A una cocina llena de aromas, a una voz que te llama a comer, a una mesa donde siempre había lugar para vos.</p>
       <p class="texto">En Chaw Fan queremos compartir ese sentimiento a través de la cocina china: platos al centro, un poquito de todo para cada uno y el cariño de recibirte como en casa. Cocinamos para que disfrutes cada bocado y, entre sabores y charlas, te lleves un recuerdo lindo de nuestra mesa.</p>
     </section>
 
-    <section class="seccion">
+    <section class="seccion seccion-destacados">
+      <p class="etiqueta">ESPECIALIDADES</p>
       <h2 class="titulo-seccion">Platos destacados</h2>
       <p class="texto">Estos son algunos de los platos que encontrás en nuestra carta.</p>
       <ul class="grilla">
         <li>
           <article class="tarjeta">
+            <img class="foto-plato" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Chinese_Fried_Rice.JPG/960px-Chinese_Fried_Rice.JPG" alt="Arroz salteado con verduras servido en un plato" width="960" height="720" loading="lazy">
             <h3 class="titulo-tarjeta">Chaw Fan</h3>
             <p class="precio">$25.000</p>
           </article>
         </li>
         <li>
           <article class="tarjeta">
+            <img class="foto-plato" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg/960px-Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg" alt="Fideos salteados con verduras y carne" width="960" height="720" loading="lazy">
             <h3 class="titulo-tarjeta">Chaw Mien</h3>
             <p class="precio">$35.000</p>
           </article>
         </li>
         <li>
           <article class="tarjeta">
+            <img class="foto-plato" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Fried_dumpling001.jpg/960px-Fried_dumpling001.jpg" alt="Empanadas chinas fritas" width="960" height="720" loading="lazy">
             <h3 class="titulo-tarjeta">Empanadas chinas</h3>
             <p class="precio">$19.500</p>
           </article>
         </li>
       </ul>
-
-      <figure class="figura">
-        <img class="imagen" src="img/arroz-al-wok.svg" alt="Tazón con arroz, verduras y palillos">
-        <figcaption class="leyenda">Arroz salteado al wok, ilustración de un plato destacado de la carta.</figcaption>
-      </figure>
+      <p class="credito">Fotografías de referencia: <a class="enlace" href="https://commons.wikimedia.org/wiki/File:Chinese_Fried_Rice.JPG">Miansari66</a> · <a class="enlace" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>; <a class="enlace" href="https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg">Andy Li</a> · <a class="enlace" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>; <a class="enlace" href="https://commons.wikimedia.org/wiki/File:Fried_dumpling001.jpg">Boonlerta</a> · <a class="enlace" href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p>
+      <a class="boton boton-secundario" href="pages/menu.html">Explorá toda la carta</a>
     </section>
 
-    <section class="seccion">
+    <section class="seccion seccion-ofertas">
+      <p class="etiqueta">MÁS PARA COMPARTIR</p>
       <h2 class="titulo-seccion">Ofertas y Promociones</h2>
       <article class="tarjeta">
         <h3 class="titulo-tarjeta">Promociones bancarias</h3>
@@ -91,8 +96,8 @@
     <p class="texto">&copy; 2026 Chaw Fan. Todos los derechos reservados.</p>
     <nav class="redes" aria-label="Compartir el proyecto en redes sociales">
       <ul class="enlaces">
-        <li><a class="enlace" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en Facebook</a></li>
-        <li><a class="enlace" href="https://x.com/intent/post?url=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web%2Ftree%2Fmain%2FChawfan">Compartir en X</a></li>
+        <li><a class="enlace" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web">Compartir en Facebook</a></li>
+        <li><a class="enlace" href="https://x.com/intent/post?url=https%3A%2F%2Fgithub.com%2FSanti-sv%2Fproyecto-desarrollo-web">Compartir en X</a></li>
       </ul>
     </nav>
   </footer>
