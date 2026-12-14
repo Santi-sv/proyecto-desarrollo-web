@@ -1,17 +1,20 @@
 # Chaw Fan — Pre-entrega 3
 
-Proyecto académico de desarrollo web: sitio de gastronomía china realizado con HTML5 y CSS3, sin frameworks ni JavaScript. Los datos comerciales se conservan como contenido del ejercicio; verificar antes de cualquier uso comercial.
+Proyecto académico de desarrollo web: sitio de gastronomía china realizado con HTML5 y CSS3, sin frameworks ni JavaScript.
 
-## Abrir el sitio
+## Cómo visualizar
 
-Clonar o descargar el repositorio y abrir index.html en el navegador. Las cinco páginas comparten styles/styles.css. Se requiere conexión a internet para Google Fonts y las fotografías de referencia.
+Clonar o descargar el repositorio y abrir `index.html` en un navegador. Las cinco páginas comparten `styles/styles.css`. Las imágenes generadas se guardan localmente en `img/`, optimizadas en WebP. Google Fonts y la fotografía externa de Chaw Mien requieren conexión; las fuentes cuentan con alternativas genéricas.
 
-## Créditos de imágenes
+## Estructura
 
-Logo generado para este proyecto, optimizado en WebP. Las ilustraciones SVG anteriores se conservan como recursos originales. Las fotografías son referencias gastronómicas y no representan necesariamente platos o locales de Chaw Fan. Se sirven desde Wikimedia Commons; se ajusta su encuadre mediante CSS.
+- `index.html`: inicio.
+- `pages/`: menú, sucursales, promociones y contacto.
+- `styles/styles.css`: hoja de estilos externa, organizada mediante comentarios.
+- `img/`: recursos visuales.
 
-- [Chinese_Fried_Rice.JPG](https://commons.wikimedia.org/wiki/File:Chinese_Fried_Rice.JPG) — Miansari66, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-- [Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg](https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg) — Andy Li, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-- [Fried_dumpling001.jpg](https://commons.wikimedia.org/wiki/File:Fried_dumpling001.jpg) — Boonlerta, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-- [Uncle_Billy%27s_Chinese_Restaurant_Interior.jpg](https://commons.wikimedia.org/wiki/File:Uncle_Billy%27s_Chinese_Restaurant_Interior.jpg) — Arthur Taksin, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- [A_chinese_meal_in_lantern.jpg](https://commons.wikimedia.org/wiki/File:A_chinese_meal_in_lantern.jpg) — Peachyeung316, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+## Créditos y carácter académico
+
+El logo y las representaciones de platos, inauguración, interior y oficina fueron generados con IA para este ejercicio. Son imágenes conceptuales, no registros de personas o acontecimientos reales. Los datos comerciales corresponden al contenido académico original.
+
+Fotografía externa de Chaw Mien: [Chow Mein with pork - Unithai 2025-07-30.jpg](https://commons.wikimedia.org/wiki/File:Chow_Mein_with_pork_-_Unithai_2025-07-30.jpg), Andy Li, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Se utiliza como referencia gastronómica. Se conservan las ilustraciones SVG originales en el historial de Git.
