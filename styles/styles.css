@@ -180,19 +180,62 @@
   width: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
+  justify-content: space-between;
   gap: 0.7rem;
-  padding: clamp(1.1rem, 3vw, 2rem);
-  background-color: #302315;
-  background-image: linear-gradient(135deg, #1d140c, #493218 70%, #806038);
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: #2e1c13;
+  background-image: linear-gradient(110deg, #160b09f2, #2d100de0 50%, #1a0c0999), url('../img/interior.webp');
+  background-position: center;
+  background-size: cover;
   color: #fff3df;
 }
-.beneficio-azul { background-color: #193752; background-image: linear-gradient(135deg, #101c2e, #1f4163, #315877); }
-.beneficio-rojo { background-color: #7a1c25; background-image: linear-gradient(135deg, #391217, #8b2129, #af4545); }
-.tarjeta-banco-chip { width: 42px; height: 31px; border: 1px solid #f7e5b5; border-radius: 0.4rem; background-image: linear-gradient(135deg, #d4a953, #f2deb0, #b68940); }
-.tarjeta-banco-marca { font-family: 'Montserrat', sans-serif; font-size: clamp(1.3rem, 3vw, 2rem); font-weight: 800; line-height: 1.15; }
-.tarjeta-banco-tipo { font-size: 0.72rem; letter-spacing: 0.16em; font-weight: 700; }
+.beneficio-azul {
+  background-color: #193752;
+  background-image: linear-gradient(120deg, #101c2ef5, #1f4163db), url('../img/interior.webp');
+}
+.beneficio-rojo {
+  background-color: #7a1c25;
+  background-image: linear-gradient(120deg, #391217f5, #8b2129db), url('../img/interior.webp');
+}
+.beneficio-cabecera, .beneficio-medios {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+.beneficio-cabecera { justify-content: space-between; }
+.tarjeta-banco-tipo {
+  color: #fff3df;
+  font-size: 0.72rem;
+  letter-spacing: 0.09em;
+  font-weight: 800;
+}
+.beneficio-sello {
+  font-family: 'Montserrat', sans-serif;
+  color: #f4c34f;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #b78542;
+  border-radius: 0.3rem;
+}
+.beneficio-destacado {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  color: #f4c34f;
+  font-weight: 800;
+  line-height: 1.1;
+  text-shadow: 0 2px 8px #000000;
+}
+.medio-pago {
+  padding: 0.4rem 0.7rem;
+  background-color: #100d0ce6;
+  color: #fff3df;
+  border: 1px solid #b78542;
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+}
 /* 06. Pie de página */
 .pie { background-color: #100d0c; color: var(--texto); text-align: center; padding: 1.6rem 1rem; border-top: 2px solid var(--acento); }
 .pie-texto { margin-bottom: 0.35rem; }
@@ -205,7 +248,6 @@
   .bloque-visual { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .tarjeta-combo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; }
   .imagen-combo { aspect-ratio: 4 / 3; }
-  .beneficio-visual { aspect-ratio: 16 / 9; }
 }
 @media (min-width: 900px) {
   .cabecera { flex-direction: row; justify-content: space-between; }
