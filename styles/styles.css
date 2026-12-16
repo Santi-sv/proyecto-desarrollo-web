@@ -339,3 +339,25 @@
     flex-basis: calc((100% - 1rem) / 2);
   }
 }
+
+/* Navegación en pantallas pequeñas */
+@media (max-width: 639px) {
+  .pagina-index .navegacion, .pagina-menu .navegacion {
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 0.65rem;
+  }
+  .pagina-index .enlaces-nav, .pagina-menu .enlaces-nav {
+    flex: none;
+    width: 100%;
+    justify-content: center;
+    gap: 0.4rem;
+  }
+  .pagina-index .logo, .pagina-menu .logo { width: 84px; }
+  .pagina-index .enlace-nav, .pagina-menu .enlace-nav {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 0.65rem;
+  }
+}
