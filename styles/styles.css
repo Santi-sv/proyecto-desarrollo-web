@@ -1,3 +1,9 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 /* 01. Identidad visual y tipografía */
 .sitio {
   --primario: #a51018;
@@ -258,4 +264,78 @@
 @media (prefers-reduced-motion: reduce) {
   .boton, .tarjeta, .enlace-nav { transition: none; }
   .boton:hover { transform: none; }
+}
+
+/* 08. Checkpoint: Box Model y Flexbox (Inicio y Menú) */
+.pagina-index .navegacion, .pagina-menu .navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 1rem;
+}
+.pagina-index .enlaces-nav, .pagina-menu .enlaces-nav {
+  justify-content: flex-end;
+  flex: 1;
+  min-width: 0;
+}
+.pagina-index .seccion, .pagina-menu .seccion {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.85rem;
+  padding: clamp(20px, 3.5vw, 2.3rem);
+  margin-bottom: 1.4rem;
+}
+.pagina-index .seccion > .etiqueta, .pagina-menu .seccion > .etiqueta,
+.pagina-index .seccion > .titulo-seccion, .pagina-menu .seccion > .titulo-seccion,
+.pagina-index .seccion > .texto, .pagina-menu .seccion > .texto {
+  margin: 0;
+}
+.pagina-index .seccion > .boton { align-self: flex-start; }
+.pagina-index .bloque-visual, .pagina-menu .bloque-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+.pagina-index .bloque-visual > *, .pagina-menu .bloque-visual > * {
+  width: 100%;
+  min-width: 0;
+}
+.pagina-index .grilla, .pagina-menu .grilla {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+}
+.pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
+  flex: 0 1 100%;
+  align-self: stretch;
+}
+.pagina-index .tarjeta-cuerpo, .pagina-menu .tarjeta-cuerpo {
+  padding: 20px;
+  gap: 0.75rem;
+}
+.pagina-index .tarjeta-cuerpo > .titulo-tarjeta, .pagina-menu .tarjeta-cuerpo > .titulo-tarjeta,
+.pagina-index .tarjeta-cuerpo > .texto, .pagina-menu .tarjeta-cuerpo > .texto {
+  margin: 0;
+}
+.pagina-index .beneficio-visual { padding: clamp(20px, 3vw, 2rem); }
+@media (min-width: 640px) {
+  .pagina-index .bloque-visual, .pagina-menu .bloque-visual { flex-direction: row; }
+  .pagina-index .bloque-visual > *, .pagina-menu .bloque-visual > * { flex: 1; width: auto; }
+  .pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
+}
+@media (min-width: 900px) {
+  .pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
+    flex-basis: calc((100% - 2rem) / 3);
+  }
+  .pagina-index .grilla-dos > .tarjeta, .pagina-menu .grilla-dos > .tarjeta {
+    flex-basis: calc((100% - 1rem) / 2);
+  }
 }
