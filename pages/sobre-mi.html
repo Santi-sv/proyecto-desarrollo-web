@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles/styles.css?v=barra-2">
+    <link rel="stylesheet" href="../styles/styles.css?v=carta-3">
     <link rel="icon" type="image/webp" href="../img/logo.webp">
   </head>
   <body class="sitio pagina-menu">
@@ -33,7 +33,22 @@
           <p class="texto hero-texto">Platos elaborados en el momento con técnicas tradicionales al wok e ingredientes frescos.</p>
         </div>
       </section>
-      <section class="seccion">
+      <nav class="indice-carta" id="categorias" aria-labelledby="titulo-categorias" tabindex="-1">
+        <h2 id="titulo-categorias">Elegí una categoría</h2>
+        <ul class="categorias">
+          <li><a href="#entradas">Entradas</a></li>
+          <li><a href="#calientes">Comidas calientes</a></li>
+          <li><a href="#frias">Comidas frías</a></li>
+          <li><a href="#postres">Postres y té</a></li>
+          <li><a href="#refrescos">Refrescos</a></li>
+          <li><a href="#jugos">Jugos naturales</a></li>
+          <li><a href="#agua">Agua</a></li>
+          <li><a href="#tragos">Tragos</a></li>
+          <li><a href="#vinos">Vinos</a></li>
+          <li><a href="#cervezas">Cervezas</a></li>
+        </ul>
+      </nav>
+      <section class="seccion categoria-carta" id="entradas" tabindex="-1">
         <p class="etiqueta">PARA EMPEZAR</p>
         <h2 class="titulo-seccion">Entradas y Bocados</h2>
         <div class="grilla">
@@ -62,10 +77,11 @@
             </div>
           </article>
         </div>
+        <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
       </section>
-      <section class="seccion">
-        <p class="etiqueta">NUESTROS CLÁSICOS</p>
-        <h2 class="titulo-seccion">Especialidades al wok</h2>
+      <section class="seccion categoria-carta" id="calientes" tabindex="-1">
+        <p class="etiqueta">ESPECIALIDADES AL WOK</p>
+        <h2 class="titulo-seccion">Comidas calientes</h2>
         <p class="texto">La carta reúne arroz y fideos salteados con verduras, carnes o mariscos.</p>
         <div class="grilla">
           <article class="tarjeta">
@@ -93,10 +109,20 @@
             </div>
           </article>
         </div>
+        <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
       </section>
-      <section class="seccion">
+      <section class="seccion categoria-carta opciones-carta" id="frias" tabindex="-1">
+        <p class="etiqueta">OPCIONES DE EJEMPLO</p>
+        <h2 class="titulo-seccion">Comidas frías</h2>
+        <ul class="lista">
+          <li>Ensalada de pepino con ajo y sésamo</li>
+          <li>Fideos fríos con zanahoria y maní</li>
+        </ul>
+        <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+      </section>
+      <section class="seccion categoria-carta" id="postres" tabindex="-1">
         <p class="etiqueta">UN FINAL DULCE</p>
-        <h2 class="titulo-seccion">Bebidas y Postres</h2>
+        <h2 class="titulo-seccion">Postres y té</h2>
         <div class="grilla grilla-dos">
           <article class="tarjeta">
             <img class="foto-plato" src="../img/te-jazmin.webp" alt="Tetera y taza de té de jazmín" width="547" height="460" loading="lazy">
@@ -114,6 +140,61 @@
               <p class="precio">$8.000</p>
             </div>
           </article>
+        </div>
+        <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+      </section>
+      <section class="seccion">
+        <p class="etiqueta">OPCIONES DE EJEMPLO</p>
+        <h2 class="titulo-seccion">Bebidas</h2>
+        <div class="bebidas">
+          <section class="categoria-carta opciones-carta" id="refrescos" tabindex="-1">
+            <h3 class="titulo-seccion">Refrescos</h3>
+            <ul class="lista">
+              <li>Cola clásica o sin azúcar</li>
+              <li>Refresco de lima y limón</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
+          <section class="categoria-carta opciones-carta" id="jugos" tabindex="-1">
+            <h3 class="titulo-seccion">Jugos naturales</h3>
+            <ul class="lista">
+              <li>Naranja exprimida</li>
+              <li>Ananá con menta</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
+          <section class="categoria-carta opciones-carta" id="agua" tabindex="-1">
+            <h3 class="titulo-seccion">Agua</h3>
+            <ul class="lista">
+              <li>Agua mineral sin gas</li>
+              <li>Agua mineral con gas</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
+          <section class="categoria-carta opciones-carta" id="tragos" tabindex="-1">
+            <h3 class="titulo-seccion">Tragos</h3>
+            <ul class="lista">
+              <li>Mojito de lichi</li>
+              <li>Gin tonic con jengibre</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
+          <section class="categoria-carta opciones-carta" id="vinos" tabindex="-1">
+            <h3 class="titulo-seccion">Vinos</h3>
+            <ul class="lista">
+              <li>Malbec</li>
+              <li>Torrontés</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
+          <section class="categoria-carta opciones-carta" id="cervezas" tabindex="-1">
+            <h3 class="titulo-seccion">Cervezas</h3>
+            <ul class="lista">
+              <li>Rubia lager</li>
+              <li>Roja artesanal</li>
+            </ul>
+            <a class="enlace volver-carta" href="#categorias">Volver a categorías</a>
+          </section>
         </div>
       </section>
     </main>
