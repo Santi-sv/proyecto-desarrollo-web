@@ -57,31 +57,37 @@
 }
 /* 02. Cabecera y navegación */
 .cabecera {
-  box-sizing: border-box;
   background-color: #100d0c;
   border-bottom: 1px solid var(--borde);
   padding: 0.7rem clamp(0.8rem, 4vw, 3rem);
+}
+.cabecera, .navegacion {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.55rem;
+  justify-content: space-between;
+  gap: 0.65rem;
 }
-.marca-enlace { display: block; flex: 0 0 auto; }
-.logo { display: block; width: 100px; height: auto; max-width: 100%; border-radius: 0.45rem; }
-.navegacion { max-width: 100%; }
+.navegacion { width: 100%; min-width: 0; }
+.marca-enlace { display: block; flex-shrink: 0; }
+.logo { display: block; width: 84px; height: auto; border-radius: 0.45rem; }
 .enlaces-nav, .enlaces-redes {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.35rem;
+  gap: 0.4rem;
   padding: 0;
   margin: 0;
 }
+.enlaces-nav { max-width: 21rem; }
 .enlace-nav {
-  display: block;
-  padding: 0.48rem 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem clamp(0.45rem, 2vw, 0.75rem);
   border: 1px solid #100d0c;
   border-radius: 0.45rem;
   color: var(--texto);
@@ -92,9 +98,18 @@
 }
 .enlace-nav:hover, .enlace-activo { background-color: var(--primario); border-color: #d24945; color: #ffffff; }
 /* 03. Portadas y secciones */
-.contenido { width: min(calc(100% - 2rem), 1180px); margin: 1.35rem auto 3rem; flex: 1; min-width: 0; }
+.contenido {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  max-width: 1212px;
+  padding: 1rem clamp(0.75rem, 3vw, 1rem) 3rem;
+  margin: 0 auto;
+  gap: 1.4rem;
+  overflow-wrap: anywhere;
+}
 .hero {
-  box-sizing: border-box;
   display: flex;
   align-items: center;
   min-height: 260px;
@@ -102,7 +117,6 @@
   border: 1px solid #825332;
   border-bottom: 4px solid var(--acento);
   border-radius: 1rem;
-  margin-bottom: 1.55rem;
   background-color: #281517;
   background-image: linear-gradient(90deg, #110809f5 0%, #140b0deb 47%, #140b0db3 100%), url('../img/arroz-wok.webp');
   background-size: cover;
@@ -116,10 +130,10 @@
 .pagina-contacto .hero { background-image: linear-gradient(90deg, #110809f5, #110809d1), url('../img/contacto.webp'); }
 .hero-cuerpo { max-width: 43rem; min-width: 0; }
 .hero-texto { max-width: 37rem; font-size: 1.12rem; font-weight: 600; }
-.acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.65rem; margin-top: 1.4rem; }
+.acciones { display: flex; flex-direction: column; gap: 0.65rem; margin-top: 1.4rem; }
 .boton {
-  box-sizing: border-box;
   display: inline-block;
+  text-align: center;
   background-color: var(--acento);
   color: #17110b;
   border: 1px solid var(--acento);
@@ -134,23 +148,43 @@
 .boton-secundario { background-color: #181110; color: var(--acento); }
 .boton-secundario:hover { background-color: #36291c; }
 .seccion {
-  box-sizing: border-box;
-  padding: clamp(1.1rem, 3.5vw, 2.3rem);
-  margin: 0 0 1.4rem;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.85rem;
+  padding: clamp(20px, 3.5vw, 2.3rem);
   background-color: var(--superficie);
   border: 1px solid var(--borde);
   border-radius: 0.9rem;
 }
 .seccion-historia { background-image: linear-gradient(115deg, #32201a, #1a1716); border-left: 4px solid var(--acento); }
 .seccion-ofertas { background-image: linear-gradient(135deg, #3b1015, #201416); }
-.bloque-visual { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; align-items: center; }
-.bloque-texto { min-width: 0; }
+.seccion > .boton, .tarjeta-cuerpo > .boton { align-self: flex-start; }
+.seccion > .etiqueta, .seccion > .titulo-seccion, .seccion > .texto,
+.tarjeta-cuerpo > .titulo-tarjeta, .tarjeta-cuerpo > .texto { margin: 0; }
+
+/* En celular, primero se lee el texto y después se ve la imagen. */
+.bloque-visual {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "informacion"
+    "foto";
+  align-items: center;
+  gap: 1.2rem;
+}
+.bloque-texto, .bloque-contacto > .tarjeta { grid-area: informacion; min-width: 0; }
+.bloque-visual > .figura { grid-area: foto; }
+.bloque-texto { display: flex; flex-direction: column; gap: 1rem; }
+.bloque-texto .texto { margin: 0; }
+
 /* 04. Tarjetas, fotografías y listas */
-.grilla { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1rem 0; }
+.grilla {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
 .tarjeta {
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
   min-width: 0;
   overflow: hidden;
   background-color: #2a211e;
@@ -158,10 +192,32 @@
   border-radius: 0.7rem;
   transition: border-color 0.2s, box-shadow 0.2s;
 }
+.pagina-index .tarjeta, .pagina-sucursales .tarjeta, .pagina-promociones .tarjeta {
+  display: flex;
+  flex-direction: column;
+}
 .tarjeta:hover { border-color: #b78542; box-shadow: 0 8px 18px #00000033; }
-.tarjeta-cuerpo { display: flex; flex-direction: column; flex: 1; min-width: 0; padding: 1.15rem; }
-.tarjeta-cuerpo .precio { margin-top: auto; }
-.tarjeta-cuerpo .boton { align-self: flex-start; margin-top: 0.5rem; }
+.tarjeta-cuerpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: 20px;
+  gap: 0.75rem;
+}
+.tarjeta-cuerpo > .precio, .tarjeta-cuerpo > .enlace { margin-top: auto; }
+
+/* La carta conserva una fila por plato en tablet. */
+.pagina-menu .tarjeta {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "imagen"
+    "detalle";
+}
+.pagina-menu .foto-plato { grid-area: imagen; }
+.pagina-menu .tarjeta-cuerpo { grid-area: detalle; }
 .foto-plato, .imagen-sucursal, .imagen-combo {
   display: block;
   width: 100%;
@@ -176,19 +232,17 @@
 .imagen { display: block; width: 100%; height: auto; border-radius: 0.65rem; background-color: #332520; }
 /* Ajuste suave de color en las escenas del restaurante. */
 .foto-natural { filter: saturate(0.78) contrast(0.96); }
-.lista { padding-left: 1.25rem; margin: 0.35rem 0 1rem; }
-.item-lista { margin-bottom: 0.35rem; }
+.lista { display: flex; flex-direction: column; gap: 0.35rem; padding-left: 1.25rem; }
 .descuento { display: block; font-size: 2rem; font-weight: 800; color: var(--acento); line-height: 1.3; margin-bottom: 0.4rem; }
 /* 05. Recursos gráficos de promociones construidos con CSS */
 .beneficio-visual {
-  box-sizing: border-box;
   aspect-ratio: 4 / 3;
   width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 0.7rem;
-  padding: clamp(1rem, 3vw, 2rem);
+  padding: clamp(20px, 3vw, 2rem);
   background-color: #2e1c13;
   background-image: linear-gradient(110deg, #160b09f2, #2d100de0 50%, #1a0c0999), url('../img/interior.webp');
   background-position: center;
@@ -247,117 +301,51 @@
 .pie-texto { margin-bottom: 0.35rem; }
 .nota-academica { color: var(--texto-secundario); font-size: 0.83rem; }
 .enlaces-redes .enlace { display: block; padding: 0.3rem; font-size: 0.9rem; }
-/* 07. Diseño adaptable: Mobile First */
+
+/* 07. Tablet */
 @media (min-width: 640px) {
-  .grilla { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bloque-visual { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .tarjeta-combo { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; }
+  .enlaces-nav { max-width: 100%; }
+  .acciones { flex-direction: row; flex-wrap: wrap; }
+  .pagina-menu .tarjeta {
+    grid-template-columns: 2fr 3fr;
+    grid-template-rows: auto;
+    grid-template-areas: "imagen detalle";
+  }
+  .pagina-menu .foto-plato { height: 100%; min-width: 0; }
+  .pagina-promociones .tarjeta-combo { flex-direction: row; }
+  .imagen-combo { width: 45%; align-self: stretch; height: auto; }
 }
-@media (min-width: 900px) {
-  .cabecera { flex-direction: row; justify-content: space-between; }
+
+@media (min-width: 768px) {
+  .cabecera, .navegacion { flex-direction: row; }
+  .enlaces-nav { justify-content: flex-end; }
+  .logo { width: 100px; }
+  .pagina-promociones .grilla-dos, .pagina-sucursales .grilla-dos { grid-template-columns: 1fr 1fr; }
+}
+
+/* 08. Escritorio */
+@media (min-width: 1024px) {
   .logo { width: 118px; }
   .enlaces-nav { gap: 0.75rem; }
-  .grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .grilla-dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bloque-contacto { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
+  .contenido { padding-top: 1.35rem; }
+  .bloque-visual {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "informacion foto";
+  }
+  .bloque-contacto { grid-template-columns: 0.85fr 1.15fr; }
+  .grilla { grid-template-columns: repeat(3, 1fr); }
+  .grilla-dos { grid-template-columns: 1fr 1fr; }
+  .pagina-menu .tarjeta {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "imagen"
+      "detalle";
+  }
+  .pagina-menu .foto-plato { height: auto; }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .boton, .tarjeta, .enlace-nav { transition: none; }
   .boton:hover { transform: none; }
-}
-
-/* 08. Checkpoint: Box Model y Flexbox (Inicio y Menú) */
-.pagina-index .navegacion, .pagina-menu .navegacion {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  width: 100%;
-  gap: 1rem;
-}
-.pagina-index .enlaces-nav, .pagina-menu .enlaces-nav {
-  justify-content: flex-end;
-  flex: 1;
-  min-width: 0;
-}
-.pagina-index .seccion, .pagina-menu .seccion {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 0.85rem;
-  padding: clamp(20px, 3.5vw, 2.3rem);
-  margin-bottom: 1.4rem;
-}
-.pagina-index .seccion > .etiqueta, .pagina-menu .seccion > .etiqueta,
-.pagina-index .seccion > .titulo-seccion, .pagina-menu .seccion > .titulo-seccion,
-.pagina-index .seccion > .texto, .pagina-menu .seccion > .texto {
-  margin: 0;
-}
-.pagina-index .seccion > .boton { align-self: flex-start; }
-.pagina-index .bloque-visual, .pagina-menu .bloque-visual {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.2rem;
-}
-.pagina-index .bloque-visual > *, .pagina-menu .bloque-visual > * {
-  width: 100%;
-  min-width: 0;
-}
-.pagina-index .grilla, .pagina-menu .grilla {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-  margin: 0;
-}
-.pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
-  flex: 0 1 100%;
-  align-self: stretch;
-}
-.pagina-index .tarjeta-cuerpo, .pagina-menu .tarjeta-cuerpo {
-  padding: 20px;
-  gap: 0.75rem;
-}
-.pagina-index .tarjeta-cuerpo > .titulo-tarjeta, .pagina-menu .tarjeta-cuerpo > .titulo-tarjeta,
-.pagina-index .tarjeta-cuerpo > .texto, .pagina-menu .tarjeta-cuerpo > .texto {
-  margin: 0;
-}
-.pagina-index .beneficio-visual { padding: clamp(20px, 3vw, 2rem); }
-@media (min-width: 640px) {
-  .pagina-index .bloque-visual, .pagina-menu .bloque-visual { flex-direction: row; }
-  .pagina-index .bloque-visual > *, .pagina-menu .bloque-visual > * { flex: 1; width: auto; }
-  .pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
-    flex-basis: calc((100% - 1rem) / 2);
-  }
-}
-@media (min-width: 900px) {
-  .pagina-index .grilla > .tarjeta, .pagina-menu .grilla > .tarjeta {
-    flex-basis: calc((100% - 2rem) / 3);
-  }
-  .pagina-index .grilla-dos > .tarjeta, .pagina-menu .grilla-dos > .tarjeta {
-    flex-basis: calc((100% - 1rem) / 2);
-  }
-}
-
-/* Navegación en pantallas pequeñas */
-@media (max-width: 639px) {
-  .pagina-index .navegacion, .pagina-menu .navegacion {
-    flex-direction: column;
-    flex-wrap: nowrap;
-    gap: 0.65rem;
-  }
-  .pagina-index .enlaces-nav, .pagina-menu .enlaces-nav {
-    flex: none;
-    width: 100%;
-    justify-content: center;
-    gap: 0.4rem;
-  }
-  .pagina-index .logo, .pagina-menu .logo { width: 84px; }
-  .pagina-index .enlace-nav, .pagina-menu .enlace-nav {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 0.5rem 0.65rem;
-  }
 }
