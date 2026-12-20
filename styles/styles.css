@@ -55,48 +55,75 @@
   outline: 3px solid var(--acento);
   outline-offset: 4px;
 }
-/* 02. Cabecera y navegación */
+/* 02. Navegación móvil con las cinco secciones visibles */
 .cabecera {
   background-color: #100d0c;
   border-bottom: 1px solid var(--borde);
-  padding: 0.7rem clamp(0.8rem, 4vw, 3rem);
+  padding: 0.75rem;
 }
-.cabecera, .navegacion {
+.navegacion {
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: space-between;
-  gap: 0.65rem;
+  width: 100%;
+  gap: 1rem;
 }
-.navegacion { width: 100%; min-width: 0; }
-.marca-enlace { display: block; flex-shrink: 0; }
-.logo { display: block; width: 84px; height: auto; border-radius: 0.45rem; }
-.enlaces-nav, .enlaces-redes {
+.marca-enlace { display: none; }
+.logo { display: block; width: 100px; height: auto; border-radius: 0.45rem; }
+.enlaces-redes {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  padding: 0;
-  margin: 0;
 }
-.enlaces-nav { max-width: 21rem; }
+.enlaces-nav {
+  list-style: none;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
 .enlace-nav {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: 0.5rem clamp(0.45rem, 2vw, 0.75rem);
-  border: 1px solid #100d0c;
-  border-radius: 0.45rem;
+  height: 100%;
+  min-height: 52px;
+  padding: 0.5rem 0.25rem;
+  background-color: #261d19;
+  border: 1px solid #916e4c;
+  border-radius: 0.55rem;
   color: var(--texto);
-  font-weight: 700;
-  font-size: 0.94rem;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
   text-decoration: none;
+  overflow-wrap: anywhere;
   transition: background-color 0.2s, border-color 0.2s;
 }
-.enlace-nav:hover, .enlace-activo { background-color: var(--primario); border-color: #d24945; color: #ffffff; }
+.inicio-nav { grid-column: 1 / -1; }
+.inicio-nav .enlace-nav { gap: 0.5rem; padding: 0.25rem; }
+.inicio-nav .enlace-nav::before {
+  content: "";
+  width: 3rem;
+  aspect-ratio: 1;
+  background: url('../img/logo.webp') center / contain no-repeat;
+  border-radius: 0.4rem;
+}
+.enlace-nav:hover, .enlace-activo {
+  background-color: var(--primario);
+  border-color: #d24945;
+  color: white;
+}
+.enlace-activo {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 2px;
+}
+
 /* 03. Portadas y secciones */
 .contenido {
   display: flex;
@@ -302,9 +329,16 @@
 .nota-academica { color: var(--texto-secundario); font-size: 0.83rem; }
 .enlaces-redes .enlace { display: block; padding: 0.3rem; font-size: 0.9rem; }
 
+/* Inicio ocupa las dos filas cuando hay espacio para leer los nombres. */
+@media (min-width: 23em) {
+  .enlaces-nav { grid-template-columns: 24% 1fr 1fr; }
+  .inicio-nav { grid-column: 1; grid-row: 1 / 3; }
+  .inicio-nav .enlace-nav { flex-direction: column; gap: 0.25rem; }
+  .inicio-nav .enlace-nav::before { width: min(100%, 4.5rem); }
+}
+
 /* 07. Tablet */
 @media (min-width: 640px) {
-  .enlaces-nav { max-width: 100%; }
   .acciones { flex-direction: row; flex-wrap: wrap; }
   .pagina-menu .tarjeta {
     grid-template-columns: 2fr 3fr;
@@ -317,9 +351,29 @@
 }
 
 @media (min-width: 768px) {
-  .cabecera, .navegacion { flex-direction: row; }
-  .enlaces-nav { justify-content: flex-end; }
-  .logo { width: 100px; }
+  .cabecera { padding: 0.7rem min(4vw, 3rem); }
+  .marca-enlace { display: block; flex-shrink: 0; }
+  .enlaces-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 0.4rem;
+    width: auto;
+  }
+  .enlace-nav, .inicio-nav .enlace-nav {
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.94rem;
+    font-weight: 700;
+    line-height: 1.65;
+    border-radius: 0.45rem;
+    text-decoration: none;
+  }
+  .enlace-nav:not(.enlace-activo):not(:hover) {
+    background-color: transparent;
+    border-color: transparent;
+  }
+  .inicio-nav .enlace-nav::before { display: none; }
   .pagina-promociones .grilla-dos, .pagina-sucursales .grilla-dos { grid-template-columns: 1fr 1fr; }
 }
 
