@@ -51,25 +51,24 @@
 .precio { font-size: 1.25rem; font-weight: 800; color: var(--acento); margin: 0; }
 .enlace { color: var(--acento); text-underline-offset: 0.2em; }
 .enlace:hover { color: #ffe2a0; }
-.enlace:focus-visible, .boton:focus-visible, .marca-enlace:focus-visible, .enlace-nav:focus-visible {
+.enlace:focus-visible, .boton:focus-visible, .enlace-nav:focus-visible {
   outline: 3px solid var(--acento);
   outline-offset: 4px;
 }
-/* 02. Navegación móvil con las cinco secciones visibles */
+/* 02. Dos grupos del mismo ancho mantienen Inicio en el centro. */
 .cabecera {
   background-color: #100d0c;
   border-bottom: 1px solid var(--borde);
-  padding: 0.75rem;
+  padding: 0.75rem clamp(0.4rem, 2.5vw, 1.25rem);
 }
 .navegacion {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: space-between;
-  width: 100%;
-  gap: 1rem;
+  gap: clamp(0.3rem, 1.8vw, 1rem);
+  max-width: 66rem;
+  margin: 0 auto;
 }
-.marca-enlace { display: none; }
-.logo { display: block; width: 100px; height: auto; border-radius: 0.45rem; }
 .enlaces-redes {
   list-style: none;
   display: flex;
@@ -79,19 +78,21 @@
   gap: 0.4rem;
 }
 .enlaces-nav {
-  list-style: none;
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
   gap: 0.5rem;
+  list-style: none;
 }
+.enlaces-nav li { flex: 1; min-width: 0; }
 .enlace-nav {
   display: flex;
   align-items: center;
   justify-content: center;
   height: 100%;
   min-height: 52px;
-  padding: 0.5rem 0.25rem;
+  padding: 0.5rem 0.125rem;
   background-color: #261d19;
   border: 1px solid #916e4c;
   border-radius: 0.55rem;
@@ -104,15 +105,16 @@
   overflow-wrap: anywhere;
   transition: background-color 0.2s, border-color 0.2s;
 }
-.inicio-nav { grid-column: 1 / -1; }
-.inicio-nav .enlace-nav { gap: 0.5rem; padding: 0.25rem; }
-.inicio-nav .enlace-nav::before {
-  content: "";
-  width: 3rem;
-  aspect-ratio: 1;
-  background: url('../img/logo.webp') center / contain no-repeat;
-  border-radius: 0.4rem;
+.inicio-nav {
+  width: clamp(3.8rem, 22%, 6.5rem);
+  height: auto;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background-color: transparent;
+  border-color: transparent;
 }
+.logo { width: 100%; max-width: 4.5rem; height: auto; border-radius: 0.4rem; }
 .enlace-nav:hover, .enlace-activo {
   background-color: var(--primario);
   border-color: #d24945;
@@ -329,59 +331,80 @@
 .nota-academica { color: var(--texto-secundario); font-size: 0.83rem; }
 .enlaces-redes .enlace { display: block; padding: 0.3rem; font-size: 0.9rem; }
 
-/* Inicio ocupa las dos filas cuando hay espacio para leer los nombres. */
-@media (min-width: 23em) {
-  .enlaces-nav { grid-template-columns: 24% 1fr 1fr; }
-  .inicio-nav { grid-column: 1; grid-row: 1 / 3; }
-  .inicio-nav .enlace-nav { flex-direction: column; gap: 0.25rem; }
-  .inicio-nav .enlace-nav::before { width: min(100%, 4.5rem); }
-}
-
 /* Índice de la carta y accesos a cada categoría */
 .pagina-menu .hero { min-height: auto; padding: clamp(1.25rem, 4vw, 3rem); }
 .pagina-menu .hero-texto { margin-bottom: 0; }
 .indice-carta, .categoria-carta { scroll-margin-top: 1rem; }
+.indice-carta {
+  color: #321c13;
+  background-color: #fff1d8;
+  border: 3px double #a36829;
+  border-radius: 0.75rem;
+  padding: clamp(0.5rem, 2.6vw, 1.5rem);
+}
 .indice-carta h2 {
   font-family: 'Montserrat', sans-serif;
-  font-size: 1.2rem;
-  margin-bottom: 0.65rem;
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  text-align: center;
+  line-height: 1.25;
+  padding: 0.35rem 0 0.75rem;
 }
-.categorias, .bebidas { display: grid; }
+.grupos-carta, .categorias, .bebidas { display: grid; gap: 1rem; }
+.grupos-carta { grid-template-columns: minmax(0, 1fr); }
+.grupo-carta h3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  color: #8b1215;
+  margin-bottom: 0.5rem;
+}
+.grupo-carta h3::before, .grupo-carta h3::after {
+  content: "";
+  flex: 1;
+  border-top: 3px double #b57836;
+}
 .categorias {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.5rem;
   list-style: none;
+  gap: 0.45rem;
 }
 .categorias a {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
+  gap: clamp(0.35rem, 1.6vw, 0.75rem);
   height: 100%;
-  min-height: 48px;
-  padding: 0.5rem 0.75rem;
-  background-color: var(--superficie);
-  border-bottom: 2px solid var(--borde);
-  border-radius: 0.35rem;
-  color: var(--texto);
+  min-height: 56px;
+  padding: 0.4rem clamp(0.35rem, 1.65vw, 0.85rem);
+  background: #fffaf0;
+  border: 1px solid #ad794a;
+  border-radius: 0.4rem;
+  color: #321c13;
+  font-size: 1rem;
+  line-height: 1.22;
+  font-weight: 800;
   text-decoration: none;
-  font-weight: 700;
-  line-height: 1.3;
 }
-.categorias a::after {
-  content: "";
-  width: 0.45rem;
-  height: 0.45rem;
+.categorias svg {
+  width: clamp(1.75rem, 8.5vw, 2.35rem);
+  height: auto;
+  aspect-ratio: 1;
   flex-shrink: 0;
-  border-right: 2px solid var(--acento);
-  border-bottom: 2px solid var(--acento);
-  transform: rotate(45deg);
 }
-.categorias a:hover, .categorias a:focus-visible { background-color: #572328; }
-.categorias a:focus-visible, .categoria-carta:target {
+.categorias a:hover, .categorias a:focus-visible, .categorias a:active {
+  border-color: #891014;
+  background-color: #ffdfaa;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.categorias a:focus-visible { outline: 3px solid #891014; outline-offset: 1px; }
+.indice-carta:focus-visible, .categoria-carta:target {
   outline: 2px solid var(--acento);
   outline-offset: 2px;
 }
+.indice-carta:focus:not(:focus-visible) { outline: none; }
 .volver-carta {
   display: inline-flex;
   align-items: center;
@@ -391,10 +414,7 @@
   gap: 0.5rem;
 }
 .volver-carta::before { content: "↑"; }
-.bebidas {
-  grid-template-columns: 1fr;
-  gap: 1rem;
-}
+.bebidas { grid-template-columns: 1fr; }
 .bebidas .opciones-carta {
   display: flex;
   flex-direction: column;
@@ -408,6 +428,7 @@
 /* 07. Tablet */
 @media (min-width: 640px) {
   .bebidas { grid-template-columns: 1fr 1fr; }
+  .bebida .categorias { grid-template-columns: repeat(3, 1fr); }
   .acciones { flex-direction: row; flex-wrap: wrap; }
   .pagina-menu .tarjeta {
     grid-template-columns: 2fr 3fr;
@@ -420,38 +441,18 @@
 }
 
 @media (min-width: 768px) {
-  .cabecera { padding: 0.7rem min(4vw, 3rem); }
-  .marca-enlace { display: block; flex-shrink: 0; }
-  .enlaces-nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 0.4rem;
-    width: auto;
-  }
-  .enlace-nav, .inicio-nav .enlace-nav {
-    min-height: 44px;
-    padding: 0.5rem 0.75rem;
-    font-size: 0.94rem;
-    font-weight: 700;
-    line-height: 1.65;
-    border-radius: 0.45rem;
-    text-decoration: none;
-  }
-  .enlace-nav:not(.enlace-activo):not(:hover) {
-    background-color: transparent;
-    border-color: transparent;
-  }
-  .inicio-nav .enlace-nav::before { display: none; }
+  .navegacion { align-items: center; }
+  .enlaces-nav { flex-direction: row; gap: 1rem; }
+  .enlace-nav { font-size: 1.1rem; }
+  .logo { max-width: 5rem; }
   .pagina-promociones .grilla-dos, .pagina-sucursales .grilla-dos { grid-template-columns: 1fr 1fr; }
 }
 
 /* 08. Escritorio */
 @media (min-width: 1024px) {
-  .categorias { grid-template-columns: repeat(5, 1fr); }
+  .grupos-carta { grid-template-columns: 2fr 3fr; gap: 1.5rem; }
+  .categorias a { min-height: 72px; }
   .bebidas { grid-template-columns: repeat(3, 1fr); }
-  .logo { width: 118px; }
-  .enlaces-nav { gap: 0.75rem; }
   .contenido { padding-top: 1.35rem; }
   .bloque-visual {
     grid-template-columns: 1fr 1fr;

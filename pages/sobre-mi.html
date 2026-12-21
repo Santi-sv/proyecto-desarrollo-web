@@ -7,20 +7,22 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../styles/styles.css?v=carta-3">
+    <link rel="stylesheet" href="../styles/styles.css?v=carta-4">
     <link rel="icon" type="image/webp" href="../img/logo.webp">
   </head>
   <body class="sitio pagina-menu">
     <header class="cabecera">
       <nav class="navegacion" aria-label="Navegación principal">
-        <a class="marca-enlace" href="../index.html" aria-label="Chaw Fan - Inicio">
-          <img class="logo" src="../img/logo.webp" alt="Logo Chaw Fan, dragón chino con un plato de fideos y la Gran Muralla" width="600" height="600">
+        <ul class="enlaces-nav">
+          <li><a class="enlace-nav enlace-activo" href="sobre-mi.html" aria-current="page">Menú</a></li>
+          <li><a class="enlace-nav" href="servicios.html">Promociones</a></li>
+        </ul>
+        <a class="enlace-nav inicio-nav" href="../index.html">
+          <img class="logo" src="../img/logo.webp" alt="Chaw Fan" width="600" height="600">
+          Inicio
         </a>
         <ul class="enlaces-nav">
-          <li class="inicio-nav"><a class="enlace-nav" href="../index.html">Inicio</a></li>
-          <li><a class="enlace-nav enlace-activo" href="sobre-mi.html" aria-current="page">Menú</a></li>
           <li><a class="enlace-nav" href="proyectos.html">Sucursales</a></li>
-          <li><a class="enlace-nav" href="servicios.html">Promociones</a></li>
           <li><a class="enlace-nav" href="contacto.html">Contacto</a></li>
         </ul>
       </nav>
@@ -35,18 +37,78 @@
       </section>
       <nav class="indice-carta" id="categorias" aria-labelledby="titulo-categorias" tabindex="-1">
         <h2 id="titulo-categorias">Elegí una categoría</h2>
-        <ul class="categorias">
-          <li><a href="#entradas">Entradas</a></li>
-          <li><a href="#calientes">Comidas calientes</a></li>
-          <li><a href="#frias">Comidas frías</a></li>
-          <li><a href="#postres">Postres y té</a></li>
-          <li><a href="#refrescos">Refrescos</a></li>
-          <li><a href="#jugos">Jugos naturales</a></li>
-          <li><a href="#agua">Agua</a></li>
-          <li><a href="#tragos">Tragos</a></li>
-          <li><a href="#vinos">Vinos</a></li>
-          <li><a href="#cervezas">Cervezas</a></li>
-        </ul>
+        <div class="grupos-carta">
+          <section class="grupo-carta comida">
+            <h3>Para comer</h3>
+            <ul class="categorias">
+              <li>
+                <a href="#entradas">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#entradas"></use></svg>
+                  Entradas
+                </a>
+              </li>
+              <li>
+                <a href="#calientes">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#calientes"></use></svg>
+                  Comidas calientes
+                </a>
+              </li>
+              <li>
+                <a href="#frias">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#frias"></use></svg>
+                  Comidas frías
+                </a>
+              </li>
+              <li>
+                <a href="#postres">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#postres"></use></svg>
+                  Postres y té
+                </a>
+              </li>
+            </ul>
+          </section>
+          <section class="grupo-carta bebida">
+            <h3>Para tomar</h3>
+            <ul class="categorias">
+              <li>
+                <a href="#refrescos">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#refrescos"></use></svg>
+                  Refrescos
+                </a>
+              </li>
+              <li>
+                <a href="#jugos">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#jugos"></use></svg>
+                  Jugos naturales
+                </a>
+              </li>
+              <li>
+                <a href="#agua">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#agua"></use></svg>
+                  Agua
+                </a>
+              </li>
+              <li>
+                <a href="#tragos">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#tragos"></use></svg>
+                  Tragos
+                </a>
+              </li>
+              <li>
+                <a href="#vinos">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#vinos"></use></svg>
+                  Vinos
+                </a>
+              </li>
+              <li>
+                <a href="#cervezas">
+                  <svg aria-hidden="true" width="36" height="36"><use href="../img/categorias.svg#cervezas"></use></svg>
+                  Cervezas
+                </a>
+              </li>
+            </ul>
+          </section>
+        </div>
       </nav>
       <section class="seccion categoria-carta" id="entradas" tabindex="-1">
         <p class="etiqueta">PARA EMPEZAR</p>
