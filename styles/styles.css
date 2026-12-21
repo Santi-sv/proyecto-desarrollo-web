@@ -423,6 +423,8 @@
   padding: 1rem 0.5rem 0;
 }
 .bebidas .titulo-seccion { font-size: 1.35rem; margin: 0; }
+.bebidas .foto-plato { border-radius: 0.6rem; }
+.bebidas .volver-carta { margin-top: auto; }
 .opciones-carta li::marker { color: var(--acento); }
 
 /* 07. Tablet */
