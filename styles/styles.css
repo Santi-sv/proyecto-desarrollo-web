@@ -371,6 +371,10 @@
   list-style: none;
   gap: 0.45rem;
 }
+.acceso-combo { grid-column: 1 / -1; }
+.acceso-combo a { justify-content: center; }
+.tarjeta-combo .tarjeta-cuerpo { justify-content: center; }
+.tarjeta-combo .etiqueta { margin: 0; }
 .categorias a {
   display: flex;
   align-items: center;
@@ -453,7 +457,9 @@
 /* 08. Escritorio */
 @media (min-width: 1024px) {
   .grupos-carta { grid-template-columns: 2fr 3fr; gap: 1.5rem; }
-  .categorias a { min-height: 72px; }
+  .categorias a { min-height: 64px; }
+  .bebida .categorias { flex: 1; }
+  .grupo-carta { display: flex; flex-direction: column; }
   .bebidas { grid-template-columns: repeat(3, 1fr); }
   .contenido { padding-top: 1.35rem; }
   .bloque-visual {
@@ -463,14 +469,14 @@
   .bloque-contacto { grid-template-columns: 0.85fr 1.15fr; }
   .grilla { grid-template-columns: repeat(3, 1fr); }
   .grilla-dos { grid-template-columns: 1fr 1fr; }
-  .pagina-menu .tarjeta {
+  .pagina-menu .grilla .tarjeta {
     grid-template-columns: 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas:
       "imagen"
       "detalle";
   }
-  .pagina-menu .foto-plato { height: auto; }
+  .pagina-menu .grilla .foto-plato { height: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
