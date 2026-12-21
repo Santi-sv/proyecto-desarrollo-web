@@ -21,7 +21,7 @@ Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto e
 
 ## Alcance académico
 
-Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las bebidas incluyen fotografías de referencia con créditos abajo. Las gráficas de promociones bancarias se hicieron con CSS.
+Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las fotografías ilustrativas de las bebidas también se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
 
 ## Referencias de precios
 
@@ -33,9 +33,9 @@ Precios orientativos de Chaw Fan en ARS, revisados el 20 de diciembre de 2026. U
 
 El Combo Parejas cuesta $54.000. Por separado: dos Chaw Fan Clásicos de $22.000 y cuatro empanadas de $4.500 suman $62.000. El ahorro es de $8.000.
 
-## Créditos de las fotografías de bebidas
+## Créditos de las imágenes de bebidas archivadas
 
-Una fotografía de referencia por categoría. No son fotos tomadas en el restaurante ficticio. Se adaptaron mediante reencuadre, ajustes suaves de color, extensión desenfocada en algunas imágenes y compresión WebP. Las adaptaciones conservan la respectiva licencia.
+Estas fotos de una revisión anterior se conservan en el repositorio, pero ya no se muestran en la carta. No son fotos tomadas en el restaurante ficticio. Se adaptaron mediante reencuadre, ajustes suaves de color, extensión desenfocada en algunas imágenes y compresión WebP. Las adaptaciones conservan la respectiva licencia.
 
 - [Té frío con limón y menta servido en Hong Kong](https://commons.wikimedia.org/wiki/File:Iced_tea_with_mint_and_lemon.jpg): Peachyeung316, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Vaso de jugo de caña de azúcar con hielo](https://commons.wikimedia.org/wiki/File:Glass_of_sugarcane_juice.jpg): Fgnievinski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
