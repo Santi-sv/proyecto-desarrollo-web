@@ -1,33 +1,24 @@
-# Chaw Fan — Box Model y Flexbox
+# Chaw Fan
 
-Proyecto académico de desarrollo web: sitio de gastronomía china realizado con HTML5 semántico y CSS3. Se conserva el contenido, los precios y los datos de las entregas anteriores. No utiliza JavaScript, frameworks ni librerías de componentes.
+Sitio de un restaurante de cocina china para el curso de Desarrollo Web de Coderhouse.
 
-## Visualización
+[Visitar Chaw Fan](https://santi-sv.github.io/proyecto-desarrollo-web/) · [Ver la carta](https://santi-sv.github.io/proyecto-desarrollo-web/pages/sobre-mi.html)
 
-Descargar o clonar el repositorio y abrir `index.html` en un navegador. La navegación funciona mediante rutas relativas. Todas las imágenes se guardan en `img/` en formato WebP; únicamente las fuentes de Google Fonts y los enlaces para compartir requieren conexión a internet. Las fuentes tienen alternativas genéricas.
+## CSS Grid y media queries
 
-## Estructura
+Las páginas elegidas para la entrega son Inicio (`index.html`) y Menú (`pages/sobre-mi.html`). Comparten la hoja de estilos `styles/styles.css` con Sucursales, Promociones y Contacto.
 
-- `index.html`: Inicio.
-- `pages/sobre-mi.html`: Menú.
-- `pages/proyectos.html`: Sucursales.
-- `pages/servicios.html`: Promociones.
-- `pages/contacto.html`: Contacto.
-- `styles/styles.css`: hoja de estilos externa compartida y organizada mediante comentarios.
-- `img/`: imágenes optimizadas.
+- En celular, las secciones ocupan el ancho disponible y los platos se muestran de a uno. El índice tiene botones grandes con el nombre y el dibujo de cada categoría.
+- A partir de 640 px, la foto y la descripción de cada plato se ubican lado a lado. Desde 768 px, los enlaces de la cabecera se alinean en una fila.
+- A partir de 1024 px, la historia del restaurante se distribuye en dos columnas y la carta muestra dos o tres platos por fila. El combo conserva su foto junto a la descripción.
+- Las áreas de Grid organizan el texto y las imágenes. Las columnas usan fracciones del espacio disponible. Flexbox distribuye los enlaces, los botones y el pie. En ambos casos se utiliza `gap` para separar los elementos.
 
-## Identidad visual
+## Cómo probarlo
 
-Rojo #A51018, negro #101010, dorado #F4C34F y crema #FFF3DF. Tipografías Montserrat y Nunito Sans, con fallback `sans-serif`. Se aplica Flexbox, CSS Grid, Media Queries, jerarquía tipográfica y selectores de clases, sin estilos en línea ni `!important`.
+Abrí el sitio y cambiá el ancho de la ventana de 1023 a 1024 px para ver el cambio de distribución. En Menú, elegí una categoría y usá el enlace de regreso. En Promociones, el botón del Combo Parejas lleva a ese mismo producto en la carta.
 
-## Cómo está hecho
+Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto en VS Code y usá Live Server desde `index.html`. Las fotos WebP y los íconos están en el proyecto. Las fuentes de Google Fonts requieren conexión.
 
-Cada página usa `header` y `nav` para la navegación, `main` para el contenido, `section` para agrupar temas, `article` para tarjetas y `footer` para el pie. La hoja de estilos define la paleta, la tipografía, el modelo de caja y los fondos. Flexbox alinea la navegación, las secciones y las tarjetas en Inicio y Menú. En las demás páginas se conserva la distribución anterior con CSS Grid. Las Media Queries cambian la distribución a partir de 640 y 900 píxeles.
+## Alcance académico
 
-## Imágenes y alcance académico
-
-El logo y las imágenes de platos, inauguración, salón, oficina y envases son representaciones conceptuales generadas con IA para este ejercicio. No son registros de personas, locales ni acontecimientos reales. Las gráficas de beneficios bancarios están realizadas con CSS y no representan tarjetas oficiales. Los datos comerciales se conservan como contenido académico y deben verificarse antes de cualquier uso comercial.
-
-## Checkpoint de Box Model y Flexbox
-
-Páginas trabajadas: `index.html` y `pages/sobre-mi.html` (Menú). Se incorpora el reset universal, se distribuye el logo y los enlaces con Flexbox, y se organizan los bloques y las tarjetas con `gap`, padding mínimo de 20 px en las secciones y cuerpos de tarjeta y separación entre secciones con margin. Se mantienen los cinco documentos HTML y la identidad visual anterior.
+Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante, los platos y las bebidas se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
