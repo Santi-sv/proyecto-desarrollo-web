@@ -21,7 +21,7 @@ Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto e
 
 ## Alcance académico
 
-Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante, los platos y las bebidas se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
+Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las bebidas se representan con ilustraciones SVG propias. Las gráficas de promociones bancarias se hicieron con CSS.
 
 ## Referencias de precios
 

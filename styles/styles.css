@@ -511,19 +511,33 @@
   padding: 1rem 0.5rem 0;
 }
 .bebidas .titulo-seccion { font-size: 1.35rem; margin: 0; }
-.bebidas .foto-plato { border-radius: 0.6rem; }
+.bebidas .foto-plato { border-radius: 0.6rem; aspect-ratio: 26 / 15; object-fit: contain; background: #231813; }
 .bebidas .volver-carta { margin-top: auto; }
 .bebidas .lista { list-style: none; padding: 0; }
 .bebidas li {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.125rem 0.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 0.75rem;
   padding: 0.45rem 0;
   border-bottom: 1px solid var(--borde);
 }
-.bebidas .precio { font-size: 1.1rem; white-space: nowrap; }
+.bebidas .precio {
+  font-size: 1.05rem;
+  white-space: nowrap;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  margin: 0;
+}
+
+.bebidas li span { overflow-wrap: break-word; }
+
+.bebidas .detalle-bebida {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.88rem;
+  color: var(--texto-suave, #e0cbb8);
+}
 
 /* 09. Tablet */
 @media (min-width: 640px) {
