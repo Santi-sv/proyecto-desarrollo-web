@@ -2,16 +2,16 @@
 
 Sitio de un restaurante de cocina china para el curso de Desarrollo Web de Coderhouse.
 
-[Visitar Chaw Fan](https://santi-sv.github.io/proyecto-desarrollo-web/) · [Ver la carta](https://santi-sv.github.io/proyecto-desarrollo-web/pages/sobre-mi.html)
+[Visitar Chaw Fan](https://santi-sv.github.io/proyecto-desarrollo-web/) · [Ver la carta](https://santi-sv.github.io/proyecto-desarrollo-web/pages/sobre-mi.html) · [Código de esta entrega (`gh-pages`)](https://github.com/Santi-sv/proyecto-desarrollo-web/tree/gh-pages)
 
 ## CSS Grid y media queries
 
-Las páginas elegidas para la entrega son Inicio (`index.html`) y Menú (`pages/sobre-mi.html`). Comparten la hoja de estilos `styles/styles.css` con Sucursales, Promociones y Contacto.
+Las páginas elegidas para la entrega son Inicio (`index.html`) y Menú (`pages/sobre-mi.html`). Comparten `styles/styles.css` con Sucursales, Promociones y Contacto. Las cinco páginas usan `styles/pie-horizontal.css` para el pie compartido.
 
 - En celular, las secciones ocupan el ancho disponible y los platos se muestran de a uno. El índice tiene botones grandes con el nombre y el dibujo de cada categoría.
 - A partir de 640 px, la foto y la descripción de cada plato se ubican lado a lado. Desde 768 px, los enlaces de la cabecera se alinean en una fila.
 - A partir de 1024 px, la historia del restaurante se distribuye en dos columnas y la carta muestra dos o tres platos por fila. El combo conserva su foto junto a la descripción.
-- Las áreas de Grid organizan el texto y las imágenes. Las columnas usan fracciones del espacio disponible. Flexbox distribuye los enlaces, los botones y el pie. En ambos casos se utiliza `gap` para separar los elementos.
+- `grid-template-areas` organiza la foto y el texto de la historia de Inicio y de las tarjetas de Menú. Las columnas usan `fr` para repartir el espacio disponible. Flexbox distribuye la navegación principal, los botones y los enlaces dentro del pie. Grid y Flexbox usan `gap` para separar los elementos.
 
 ## Cómo probarlo
 
@@ -21,7 +21,7 @@ Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto e
 
 ## Alcance académico
 
-Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las fotografías ilustrativas de las bebidas también se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
+Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante, los platos y las bebidas se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
 
 ## Referencias de precios
 

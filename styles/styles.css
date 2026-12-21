@@ -373,47 +373,7 @@
   padding-top: 1rem;
 }
 
-/* 07. Pie de página */
-.pie {
-  background-color: #100d0c;
-  border-top: 2px solid var(--acento);
-  padding: 1.75rem 1rem 1.25rem;
-}
-.pie-contenido, .pie-grupo, .marca-pie {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.pie-contenido {
-  max-width: 72rem;
-  margin: 0 auto;
-  justify-content: space-between;
-  gap: 1.25rem;
-  text-align: center;
-}
-.marca-pie {
-  gap: 0.4rem;
-  color: var(--texto);
-  text-underline-offset: 0.2em;
-}
-.pie-grupo { gap: 0.125rem; }
-.pie-grupo h2 { font-size: 1.1rem; font-weight: 800; }
-.pie-grupo .enlace {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-weight: 700;
-}
-.marca-pie:focus-visible { outline: 3px solid var(--acento); outline-offset: 4px; }
-.nota-academica {
-  max-width: 72rem;
-  margin: 1.25rem auto 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--borde);
-  color: var(--texto-secundario);
-  font-size: 0.9rem;
-  text-align: center;
-}
+/* 07. El pie compartido está en pie-horizontal.css. */
 
 /* 08. Índice de la carta y accesos a cada categoría */
 .pagina-menu .hero { min-height: auto; padding: clamp(1.25rem, 4vw, 3rem); }
@@ -544,14 +504,6 @@
   .bebidas { grid-template-columns: 1fr 1fr; }
   .bebida .categorias { grid-template-columns: repeat(3, 1fr); }
   .acciones { flex-direction: row; flex-wrap: wrap; }
-  .pie-contenido {
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    text-align: left;
-  }
-  .pie-grupo { align-items: flex-start; }
-  .pie-grupo, .marca-pie { flex: 1 1 40%; }
   .pagina-menu .tarjeta {
     grid-template-columns: 2fr 3fr;
     grid-template-rows: auto;
@@ -588,7 +540,6 @@
   .bebidas { grid-template-columns: repeat(3, 1fr); }
   .contenido { padding-top: 1.35rem; }
   .hero-inicio { background-position: center, right -6rem center; background-size: cover, cover; }
-  .pie-grupo, .marca-pie { flex: 0 1 auto; }
   .seccion-historia .bloque-visual {
     grid-template-columns: 1.1fr 1fr;
     gap: 2rem;
