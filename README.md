@@ -22,3 +22,13 @@ Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto e
 ## Alcance académico
 
 Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante, los platos y las bebidas se generaron con IA para este ejercicio. Las gráficas de promociones bancarias se hicieron con CSS.
+
+## Referencias de precios
+
+Precios orientativos de Chaw Fan en ARS, revisados el 20 de diciembre de 2026. Usamos cartas de Buenos Aires como referencia, no copiamos una carta completa. Para bebidas menos comunes, como el baijiu o el Shaoxing, estimamos el precio por comparación con otras bebidas de la misma categoría.
+
+- [Shanghai Express](https://comidachina.com.ar/): platos al wok, entradas y combos.
+- [PIBÄ Barrio Chino](https://piba.com.ar/pages/menu-barrio-chino): aguas, gaseosas y limonadas.
+- [Yatai Yatoi Palermo](https://www.yataiyatoi.com/cartaqr/carta-qr-yatai-palermo.pdf#page=4): cerveza importada, cócteles y vinos por copa.
+
+El Combo Parejas cuesta $54.000. Por separado: dos Chaw Fan Clásicos de $22.000 y cuatro empanadas de $4.500 suman $62.000. El ahorro es de $8.000.
