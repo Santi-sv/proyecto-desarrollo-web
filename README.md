@@ -21,7 +21,7 @@ Para verlo localmente con todos los íconos SVG, abrí la carpeta del proyecto e
 
 ## Alcance académico
 
-Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las bebidas se representan con ilustraciones SVG propias. Las gráficas de promociones bancarias se hicieron con CSS.
+Los precios están expresados en pesos argentinos. Los datos comerciales, teléfonos, direcciones y beneficios son ilustrativos. Las imágenes del restaurante y los platos se generaron con IA para este ejercicio. Las bebidas incluyen fotografías de referencia con créditos abajo. Las gráficas de promociones bancarias se hicieron con CSS.
 
 ## Referencias de precios
 
@@ -32,3 +32,14 @@ Precios orientativos de Chaw Fan en ARS, revisados el 20 de diciembre de 2026. U
 - [Yatai Yatoi Palermo](https://www.yataiyatoi.com/cartaqr/carta-qr-yatai-palermo.pdf#page=4): cerveza importada, cócteles y vinos por copa.
 
 El Combo Parejas cuesta $54.000. Por separado: dos Chaw Fan Clásicos de $22.000 y cuatro empanadas de $4.500 suman $62.000. El ahorro es de $8.000.
+
+## Créditos de las fotografías de bebidas
+
+Una fotografía de referencia por categoría. No son fotos tomadas en el restaurante ficticio. Se adaptaron mediante reencuadre, ajustes suaves de color, extensión desenfocada en algunas imágenes y compresión WebP. Las adaptaciones conservan la respectiva licencia.
+
+- [Té frío con limón y menta servido en Hong Kong](https://commons.wikimedia.org/wiki/File:Iced_tea_with_mint_and_lemon.jpg): Peachyeung316, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Vaso de jugo de caña de azúcar con hielo](https://commons.wikimedia.org/wiki/File:Glass_of_sugarcane_juice.jpg): Fgnievinski, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Soda con limón en salmuera y hielo, al estilo de Hong Kong](https://commons.wikimedia.org/wiki/File:Salted_Lemon_7_Up.jpg): Neodymium+Nd, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Copa de baijiu, destilado chino](https://commons.wikimedia.org/wiki/File:Jiugui.jpg): Badagnani, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+- [Vino de arroz Shaoxing servido en vaso](https://commons.wikimedia.org/wiki/File:Shaoxing_wine_in_a_glass_by_udono_in_Tokyo.jpg): udono, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
+- [Cerveza Tsingtao Lager en botella y vaso](https://commons.wikimedia.org/wiki/File:Bottle_and_glas_of_Chinese_Tsingtao_beer.jpg): Derbrauni, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
